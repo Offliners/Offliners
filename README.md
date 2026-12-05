@@ -125,9 +125,9 @@ Supervisor Engineer · 2026 – Now
 
 ## Top 3 Paper in arXiv Computer Science and Hardware Architecture
 <!-- ARXIV_DIGEST_TOP3_START -->
-1. [Generation Models Know Space: Unleashing Implicit 3D Priors for Scene Understanding](https://arxiv.org/abs/2603.19235v1)
-2. [Matryoshka Gaussian Splatting](https://arxiv.org/abs/2603.19234v1)
-3. [Cubic Discrete Diffusion: Discrete Visual Generation on High-Dimensional Representation Tokens](https://arxiv.org/abs/2603.19232v1)
+1. [Agentic Geometric Perception](https://arxiv.org/abs/2612.06322v1)
+2. [Linear? Representation? Hypothesis?](https://arxiv.org/abs/2612.06321v1)
+3. [EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture](https://arxiv.org/abs/2612.06320v1)
 <!-- ARXIV_DIGEST_TOP3_END -->
 
 
